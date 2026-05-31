@@ -1,0 +1,12 @@
+name: Digital_health_Dashboard
+title: Digital_health_Dashboard
+username: adam-g
+account: adam-g
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17358458
+bundleId: 11992108
+url: https://adam-g.shinyapps.io/Digital_health_Dashboard/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
